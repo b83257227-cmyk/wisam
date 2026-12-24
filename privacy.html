@@ -1,40 +1,43 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>سياسة الخصوصية — أُفُق</title>
-  <meta name="description" content="سياسة الخصوصية الخاصة بتطبيق أُفُق وطريقة التعامل مع البيانات وحمايتها." />
+  <title>سياسة الخصوصية — وِسام (Wisam)</title>
+  <meta name="description" content="سياسة الخصوصية الخاصة بتطبيق وِسام وطريقة حماية البيانات والمعلومات." />
   <link rel="icon" type="image/png" href="assets/app-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="index.html">
-        <img id="p-icon" src="assets/app-icon.webp" alt="أيقونة تطبيق أُفُق" width="38" height="38" />
-        <span id="p-name">أُفُق</span>
+        <img id="p-icon" src="assets/app-icon.webp" alt="شعار تطبيق وِسام" width="40" height="40" />
+        <div class="brand-text">
+          <span id="p-name" class="brand-ar">وِسام</span>
+          <span id="p-en" class="brand-en">WISAM</span>
+        </div>
       </a>
-      <a class="btn btn-secondary btn-sm" href="index.html">العودة لصفحة التحميل</a>
+      <a class="btn btn-secondary btn-sm" href="index.html">العودة للصفحة الرئيسية</a>
     </div>
   </header>
 
   <main class="container doc-wrap">
     <article class="doc-card">
       <h1>سياسة الخصوصية</h1>
-      <p class="doc-meta">تطبيق <strong id="p-app-name">أُفُق</strong> • آخر تحديث: <span id="p-updated">ديسمبر 2026</span></p>
+      <p class="doc-meta">تطبيق <strong id="p-app-name">وِسام</strong> • آخر تحديث: <span id="p-updated">ديسمبر 2026</span></p>
       <div id="p-sections"></div>
-      <h2>التواصل معنا</h2>
-      <p>لأي استفسار أو طلب متعلق ببياناتك، يمكنك التواصل معنا مباشرة عبر <a id="p-email" href="https://github.com/b83257227-cmyk/app-download-site/issues" target="_blank" rel="noopener" style="color:var(--accent);font-weight:700">صفحة الدعم والتواصل</a>.</p>
+      <h2>التواصل والدعم</h2>
+      <p>لأي استفسار أو طلب متعلق ببياناتك، تواصل معنا عبر <a id="p-email" href="https://github.com/b83257227-cmyk/app-download-site/issues" target="_blank" rel="noopener" style="color:var(--accent-ink);font-weight:700">صفحة الدعم والتواصل</a>.</p>
     </article>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div><strong id="p-footer-name">أُفُق</strong> — جميع الحقوق محفوظة</div>
+      <div><strong id="p-footer-name">وِسام</strong> — جميع الحقوق محفوظة</div>
       <div class="footer-links">
         <a href="index.html">الرئيسية</a>
       </div>
@@ -47,11 +50,12 @@
       const cfg = window.APP_CONFIG || {};
       const esc = (s) => String(s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
       if (cfg.accentColor) document.documentElement.style.setProperty("--accent", cfg.accentColor);
-      document.title = `سياسة الخصوصية — ${cfg.name || "أُفُق"}`;
+      document.title = `سياسة الخصوصية — ${cfg.name || "وِسام"}`;
       document.getElementById("p-icon").src = cfg.icon || "assets/app-icon.webp";
-      document.getElementById("p-name").textContent = cfg.name || "";
-      document.getElementById("p-app-name").textContent = cfg.name || "";
-      document.getElementById("p-footer-name").textContent = cfg.name || "";
+      document.getElementById("p-name").textContent = cfg.name || "وِسام";
+      document.getElementById("p-en").textContent = (cfg.englishName || "WISAM").toUpperCase();
+      document.getElementById("p-app-name").textContent = cfg.name || "وِسام";
+      document.getElementById("p-footer-name").textContent = cfg.name || "وِسام";
       document.getElementById("p-updated").textContent = (cfg.privacy && cfg.privacy.lastUpdated) || "";
       const emailEl = document.getElementById("p-email");
       if (cfg.contactUrl) {
@@ -67,7 +71,7 @@
       document.getElementById("p-sections").innerHTML = sections
         .map((sec) => `<h2>${esc(sec.title)}</h2><p>${esc(sec.body)}</p>`)
         .join("");
-      const saved = localStorage.getItem("app_site_theme");
+      const saved = localStorage.getItem("wisam_site_theme");
       if (saved) document.documentElement.dataset.theme = saved;
     })();
   </script>

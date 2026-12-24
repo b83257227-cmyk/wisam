@@ -1,19 +1,20 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>تحميل تطبيق أُفُق — الصفحة الرسمية</title>
-  <meta name="description" content="حمّل تطبيق أُفُق لإدارة المهام اليومية ومتابعة الأداء الأسبوعي بواجهة عربية خفيفة وسريعة لأجهزة أندرويد." />
-  <meta property="og:title" content="تحميل تطبيق أُفُق (Ofoq) — الصفحة الرسمية" />
-  <meta property="og:description" content="نظّم يومك، تابع إنجازك، وانطلق بإنتاجية أوضح. نسخة رسمية خفيفة وآمنة." />
+  <title>وِسام (Wisam) — الصفحة الرسمية للتحميل</title>
+  <meta name="description" content="وِسام — تجربة عربية فاخرة وخفيفة لإدارة أولوياتك اليومية ومؤشرات إنجازك بتصميم أسود مطفي وذهب شامبانيا مصقول." />
+  <meta property="og:title" content="وِسام (Wisam) — حين تجتمع الدقة بالفخامة" />
+  <meta property="og:description" content="تطبيق عربي راقٍ لإدارة الأولويات ومؤشرات الأداء بواجهة هادئة وخالية من الضجيج." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://b83257227-cmyk.github.io/app-download-site/" />
   <meta property="og:image" content="https://b83257227-cmyk.github.io/app-download-site/assets/app-icon.png" />
+  <meta name="theme-color" content="#0A0A0C" />
   <link rel="icon" type="image/png" href="assets/app-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -23,16 +24,19 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#top" id="brand-link">
-        <img id="nav-icon" src="assets/app-icon.webp" alt="أيقونة تطبيق أُفُق" width="38" height="38" />
-        <span id="nav-name">أُفُق</span>
+        <img id="nav-icon" src="assets/app-icon.webp" alt="شعار تطبيق وِسام" width="40" height="40" />
+        <div class="brand-text">
+          <span id="nav-name" class="brand-ar">وِسام</span>
+          <span id="nav-en" class="brand-en">WISAM</span>
+        </div>
       </a>
 
       <nav class="nav-links" aria-label="التنقل الرئيسي">
-        <a href="#features">المميزات</a>
-        <a href="#screenshots">صور التطبيق</a>
-        <a href="#download-section">التحميل والتثبيت</a>
-        <a href="#changelog">التحديثات</a>
-        <a href="#faq">الأسئلة الشائعة</a>
+        <a href="#features">المزايا</a>
+        <a href="#screenshots">الواجهات</a>
+        <a href="#download-section">التحميل</a>
+        <a href="#changelog">الإصدارات</a>
+        <a href="#faq">الأسئلة</a>
       </nav>
 
       <div class="header-actions">
@@ -44,11 +48,11 @@
           <span class="btn-label">تخصيص</span>
         </button>
 
-        <button id="theme-toggle-btn" class="icon-btn" type="button" aria-label="تبديل المظهر الفاتح والداكن" title="تبديل المظهر">
-          <svg id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <button id="theme-toggle-btn" class="icon-btn" type="button" aria-label="تبديل المظهر الداكن والفاتح" title="تبديل المظهر">
+          <svg id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none">
             <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
           </svg>
-          <svg id="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none">
+          <svg id="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"></circle>
             <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
           </svg>
@@ -63,15 +67,18 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           <div class="app-identity">
-            <img id="hero-icon" class="hero-icon" src="assets/app-icon.webp" alt="شعار التطبيق" width="72" height="72" />
+            <img id="hero-icon" class="hero-icon" src="assets/app-icon.webp" alt="أيقونة تطبيق وِسام" width="82" height="82" />
             <div class="identity-meta">
-              <span id="hero-category" class="identity-category">الإنتاجية وتنظيم الوقت</span>
-              <span id="hero-dev" class="identity-dev">استوديو أُفُق للتطبيقات</span>
+              <span id="hero-category" class="identity-category">إصدار فاخر • الإنتاجية وتنظيم الوقت</span>
+              <span id="hero-dev" class="identity-dev">دار وِسام للتطبيقات</span>
             </div>
           </div>
 
-          <h1 id="hero-title">أُفُق</h1>
-          <p id="hero-tagline" class="hero-tagline">نظّم يومك، تابع إنجازك، وانطلق بإنتاجية أوضح</p>
+          <h1>
+            <span id="hero-title">وِسام</span>
+            <span id="hero-wordmark" class="hero-wordmark">WISAM</span>
+          </h1>
+          <p id="hero-tagline" class="hero-tagline">حين تجتمع الدقة بالهدوء والفخامة في مكان واحد</p>
           <p id="hero-desc" class="hero-desc"></p>
 
           <div class="cta-row">
@@ -82,7 +89,7 @@
                 <line x1="12" y1="15" x2="12" y2="3"></line>
               </svg>
               <span>
-                <span id="hero-btn-label">تحميل للأندرويد (APK)</span>
+                <span id="hero-btn-label">قريباً — الإصدار التأسيسي</span>
                 <small id="hero-btn-meta" class="cta-sub">الإصدار 1.0.0 • 18.4 MB</small>
               </span>
             </a>
@@ -101,7 +108,7 @@
                 <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
                 <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
               </svg>
-              نسخ رابط الصفحة
+              نسخ الرابط
             </button>
           </div>
 
@@ -119,7 +126,7 @@
               <span id="meta-android" class="meta-value">8.0+</span>
             </div>
             <div class="meta-item" role="listitem">
-              <span class="meta-label">السعر</span>
+              <span class="meta-label">الترخيص</span>
               <span id="meta-price" class="meta-value">مجاني</span>
             </div>
           </div>
@@ -130,21 +137,19 @@
               <line x1="12" y1="8" x2="12" y2="12"></line>
               <line x1="12" y1="16" x2="12.01" y2="16"></line>
             </svg>
-            <span id="demo-banner-text">الإصدار الأول قيد التجهيز النهائي — سيُفعّل رابط التحميل المباشر لملف APK فور النشر.</span>
+            <span id="demo-banner-text">الإصدار التأسيسي قيد المراجعة النهائية — سيُفعّل رابط التحميل المباشر لملف APK فور الإطلاق.</span>
           </div>
         </div>
 
         <div class="hero-visual">
-          <div class="phone-frame" aria-label="معاينة واجهة التطبيق">
-            <div class="phone-screen">
-              <img id="hero-screen" src="assets/screen-home.webp" alt="لقطة شاشة للواجهة الرئيسية للتطبيق" />
-            </div>
+          <div class="phone-frame" aria-label="معاينة واجهة تطبيق وِسام">
+            <div id="hero-screen-slot" class="phone-screen"></div>
           </div>
 
-          <div class="qr-float" aria-label="رمز QR لتحميل التطبيق">
+          <div class="qr-float" aria-label="رمز QR لفتح الموقع على هاتفك">
             <div id="hero-qr" class="qr-box"></div>
-            <p class="qr-title">امسح للتحميل</p>
-            <p class="qr-sub">مباشرة على هاتفك</p>
+            <p class="qr-title">امسح بالهاتف</p>
+            <p class="qr-sub">وصول فوري للصفحة</p>
           </div>
         </div>
       </div>
@@ -154,8 +159,9 @@
     <section class="section" id="features">
       <div class="container">
         <div class="section-head">
-          <h2>ليش تستخدم التطبيق؟</h2>
-          <p>كل اللي تحتاجه في تجربة واحدة سريعة وبسيطة بدون تعقيد.</p>
+          <span class="section-eyebrow">المعايير</span>
+          <h2>تجربة صُمّمت بأدق التفاصيل</h2>
+          <p>كل ميزة وُجدت لسبب واضح: سرعة أكبر، تركيز أعمق، وإحساس مختلف مع كل استخدام.</p>
         </div>
         <div id="features-grid" class="features-grid"></div>
       </div>
@@ -165,8 +171,9 @@
     <section class="section section-alt" id="screenshots">
       <div class="container">
         <div class="section-head center">
-          <h2>جولة داخل التطبيق</h2>
-          <p>اضغط على أي صورة لعرضها بالحجم الكامل.</p>
+          <span class="section-eyebrow">الواجهات</span>
+          <h2>نظرة من داخل وِسام</h2>
+          <p>اضغط على أي شاشة لاستعراضها بوضوح كامل.</p>
         </div>
         <div id="screenshots-grid" class="screenshots-grid"></div>
       </div>
@@ -176,17 +183,18 @@
     <section class="section" id="download-section">
       <div class="container">
         <div class="section-head">
-          <h2>التحميل وطريقة التثبيت</h2>
-          <p>ثبّت النسخة الرسمية على هاتفك الأندرويد في أقل من دقيقة.</p>
+          <span class="section-eyebrow">التحميل</span>
+          <h2>النسخة الرسمية لأندرويد</h2>
+          <p>خطوات بسيطة لتثبيت التطبيق مباشرة على هاتفك بأمان تام.</p>
         </div>
 
         <div class="download-grid">
           <div class="download-panel reveal">
             <div class="download-panel-head">
-              <img id="panel-icon" src="assets/app-icon.webp" alt="أيقونة التطبيق" width="56" height="56" />
+              <img id="panel-icon" src="assets/app-icon.webp" alt="أيقونة تطبيق وِسام" width="60" height="60" />
               <div>
-                <h3 id="panel-name">أُفُق</h3>
-                <span id="panel-subtitle">النسخة الرسمية لنظام أندرويد</span>
+                <h3 id="panel-name">وِسام</h3>
+                <span id="panel-subtitle">النسخة الرسمية الموقّعة لأندرويد</span>
               </div>
             </div>
 
@@ -196,11 +204,11 @@
                 <span id="spec-version" class="spec-val">1.0.0</span>
               </li>
               <li>
-                <span class="spec-key">تاريخ التحديث</span>
+                <span class="spec-key">تاريخ الإصدار</span>
                 <span id="spec-date" class="spec-val" style="direction:rtl">ديسمبر 2026</span>
               </li>
               <li>
-                <span class="spec-key">حجم الملف</span>
+                <span class="spec-key">حجم الحزمة</span>
                 <span id="spec-size" class="spec-val">18.4 MB</span>
               </li>
               <li>
@@ -209,7 +217,7 @@
               </li>
               <li>
                 <span class="spec-key">معرّف الحزمة</span>
-                <span id="spec-package" class="spec-val">app.ofoq.mobile</span>
+                <span id="spec-package" class="spec-val">app.wisam.mobile</span>
               </li>
             </ul>
 
@@ -220,7 +228,7 @@
                   <polyline points="7 10 12 15 17 10"></polyline>
                   <line x1="12" y1="15" x2="12" y2="3"></line>
                 </svg>
-                تحميل ملف APK الآن
+                ملف APK قيد التجهيز للنشر
               </a>
               <a id="panel-ios-btn" class="btn btn-secondary" href="#" target="_blank" rel="noopener" style="display:none">
                 تحميل لآيفون (App Store / TestFlight)
@@ -235,34 +243,34 @@
             <div class="inline-qr-row">
               <div id="panel-qr" class="qr-box"></div>
               <div class="inline-qr-text">
-                <strong>بتتصفح من الكمبيوتر؟</strong>
-                <span>وجّه كاميرا هاتفك لرمز QR لفتح رابط التحميل مباشرة بدون ما تنقل الملف.</span>
+                <strong>تصفّح من هاتفك</strong>
+                <span>وجّه الكاميرا نحو رمز QR لفتح الصفحة مباشرة والاحتفاظ بها.</span>
               </div>
             </div>
           </div>
 
           <div class="steps-list">
             <article class="step-card reveal">
-              <div class="step-num">1</div>
+              <div class="step-num">١</div>
               <div>
-                <h3>حمّل ملف APK</h3>
-                <p>اضغط على زر "تحميل ملف APK الآن" وانتظر حتى يكتمل تنزيل الملف على هاتفك الأندرويد.</p>
+                <h3>حمّل ملف APK الرسمي</h3>
+                <p>اضغط زر التحميل المباشر فور تفعيله، وانتظر اكتمال تنزيل الملف على جهازك الأندرويد بدون أي إعلانات أو وسيط.</p>
               </div>
             </article>
 
             <article class="step-card reveal">
-              <div class="step-num">2</div>
+              <div class="step-num">٢</div>
               <div>
                 <h3>اسمح بالتثبيت من المتصفح</h3>
-                <p>عند فتح الملف، لو ظهرت رسالة "تثبيت التطبيقات غير المعروفة"، اضغط <strong>الإعدادات</strong> ثم فعّل خيار السماح للمتصفح الذي استخدمته.</p>
+                <p>عند فتح الملف، لو ظهرت رسالة "تثبيت التطبيقات غير المعروفة"، اختر <strong>الإعدادات</strong> وفعّل السماح للمتصفح الذي استخدمته.</p>
               </div>
             </article>
 
             <article class="step-card reveal">
-              <div class="step-num">3</div>
+              <div class="step-num">٣</div>
               <div>
-                <h3>اضغط تثبيت وابدأ الاستخدام</h3>
-                <p>ارجع واضغط <strong>تثبيت (Install)</strong>، وخلال ثوانٍ سيظهر التطبيق على شاشتك الرئيسية جاهزاً للعمل.</p>
+                <h3>ابدأ تجربتك مع وِسام</h3>
+                <p>اضغط <strong>تثبيت (Install)</strong>، وخلال لحظات ستجد أيقونة وِسام الذهبية جاهزة على شاشتك الرئيسية.</p>
               </div>
             </article>
           </div>
@@ -274,8 +282,9 @@
     <section class="section section-alt" id="changelog">
       <div class="container">
         <div class="section-head">
-          <h2>سجل التحديثات</h2>
-          <p>تابع آخر الإضافات والتحسينات في كل إصدار.</p>
+          <span class="section-eyebrow">التطوّر</span>
+          <h2>سجل الإصدارات</h2>
+          <p>توثيق واضح لكل إضافة وتحسين يصل إلى التطبيق.</p>
         </div>
         <div id="changelog-list" class="changelog-list"></div>
       </div>
@@ -285,8 +294,9 @@
     <section class="section" id="faq">
       <div class="container">
         <div class="section-head center">
+          <span class="section-eyebrow">إجابات</span>
           <h2>الأسئلة الشائعة</h2>
-          <p>إجابات سريعة لأكثر الأسئلة حول التحميل والتثبيت والتحديث.</p>
+          <p>كل ما تحتاج معرفته حول الإطلاق، الأمان، والتحديثات.</p>
         </div>
         <div id="faq-list" class="faq-list"></div>
       </div>
@@ -297,32 +307,34 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
-        <strong id="footer-name">أُفُق</strong>
+        <strong id="footer-name">وِسام</strong>
         <span> — جميع الحقوق محفوظة © <span id="footer-year">2026</span></span>
       </div>
       <div class="footer-links">
         <a href="privacy.html">سياسة الخصوصية</a>
-        <a id="footer-email" href="https://github.com/b83257227-cmyk/app-download-site/issues" target="_blank" rel="noopener">تواصل معنا</a>
-        <a href="#top">العودة للأعلى</a>
+        <a id="footer-email" href="https://github.com/b83257227-cmyk/app-download-site/issues" target="_blank" rel="noopener">الدعم والتواصل</a>
+        <a href="#top">الأعلى</a>
       </div>
     </div>
   </footer>
 
   <!-- Lightbox Modal -->
-  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="عرض صورة التطبيق">
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="عرض شاشة التطبيق">
     <button id="lightbox-close" class="lightbox-close" type="button" aria-label="إغلاق">
-      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
         <line x1="18" y1="6" x2="6" y2="18"></line>
         <line x1="6" y1="6" x2="18" y2="18"></line>
       </svg>
     </button>
     <div class="lightbox-content">
-      <img id="lightbox-img" src="" alt="" />
+      <div class="lightbox-phone">
+        <div id="lightbox-slot" class="lightbox-slot"></div>
+      </div>
       <p id="lightbox-caption" class="lightbox-caption"></p>
     </div>
   </div>
 
-  <!-- Live Customizer Drawer -->
+  <!-- Customizer Drawer -->
   <div id="drawer-backdrop" class="drawer-backdrop"></div>
   <aside id="customizer-drawer" class="drawer" aria-label="تخصيص بيانات التطبيق" aria-hidden="true">
     <div class="drawer-head">
@@ -335,18 +347,24 @@
       </button>
     </div>
     <div class="drawer-body">
-      <p class="drawer-note">جرّب بيانات تطبيقك وشاهد النتيجة فوراً، ثم اضغط "تحميل config.js" واستبدل الملف داخل مجلد الموقع.</p>
+      <p class="drawer-note">عدّل أي تفصيل وشاهد النتيجة فوراً، ثم حمّل ملف config.js الجاهز للاستبدال في المستودع.</p>
 
-      <div class="field">
-        <label for="cfg-name">اسم التطبيق</label>
-        <input id="cfg-name" type="text" />
+      <div class="field-row">
+        <div class="field">
+          <label for="cfg-name">اسم التطبيق (عربي)</label>
+          <input id="cfg-name" type="text" />
+        </div>
+        <div class="field">
+          <label for="cfg-en">الاسم الإنجليزي</label>
+          <input id="cfg-en" type="text" dir="ltr" />
+        </div>
       </div>
       <div class="field">
-        <label for="cfg-tagline">وصف مختصر (سطر واحد)</label>
+        <label for="cfg-tagline">العبارة الرئيسية</label>
         <input id="cfg-tagline" type="text" />
       </div>
       <div class="field">
-        <label for="cfg-desc">وصف التطبيق</label>
+        <label for="cfg-desc">الوصف</label>
         <textarea id="cfg-desc" rows="3"></textarea>
       </div>
       <div class="field-row">
@@ -355,7 +373,7 @@
           <input id="cfg-category" type="text" />
         </div>
         <div class="field">
-          <label for="cfg-dev">اسم المطور</label>
+          <label for="cfg-dev">اسم الدار / المطوّر</label>
           <input id="cfg-dev" type="text" />
         </div>
       </div>
@@ -365,7 +383,7 @@
           <input id="cfg-version" type="text" dir="ltr" />
         </div>
         <div class="field">
-          <label for="cfg-size">حجم الملف</label>
+          <label for="cfg-size">الحجم</label>
           <input id="cfg-size" type="text" dir="ltr" />
         </div>
       </div>
@@ -384,18 +402,18 @@
         <input id="cfg-apk" type="url" dir="ltr" placeholder="https://github.com/user/repo/releases/latest/download/app.apk" />
       </div>
       <div class="field">
-        <label for="cfg-web">رابط نسخة الويب (اختياري — مثل Floot)</label>
+        <label for="cfg-web">رابط نسخة الويب (اختياري)</label>
         <input id="cfg-web" type="url" dir="ltr" placeholder="https://yourapp.floot.app" />
       </div>
       <div class="field">
-        <label>لون الهوية الرئيسي</label>
+        <label>لون الفخامة الرئيسي</label>
         <div class="color-swatches" id="color-swatches">
-          <button type="button" class="swatch" data-color="#0F766E" style="background:#0F766E" aria-label="أخضر زمردي"></button>
-          <button type="button" class="swatch" data-color="#0369A1" style="background:#0369A1" aria-label="أزرق سماوي"></button>
-          <button type="button" class="swatch" data-color="#1D4ED8" style="background:#1D4ED8" aria-label="أزرق ملكي"></button>
-          <button type="button" class="swatch" data-color="#B45309" style="background:#B45309" aria-label="كهرماني"></button>
-          <button type="button" class="swatch" data-color="#BE123C" style="background:#BE123C" aria-label="عنابي"></button>
-          <button type="button" class="swatch" data-color="#1E293B" style="background:#1E293B" aria-label="رمادي داكن"></button>
+          <button type="button" class="swatch" data-color="#C9A45C" style="background:#C9A45C" aria-label="ذهب شامبانيا"></button>
+          <button type="button" class="swatch" data-color="#B67B48" style="background:#B67B48" aria-label="برونزي دافئ"></button>
+          <button type="button" class="swatch" data-color="#359A84" style="background:#359A84" aria-label="زمردي داكن"></button>
+          <button type="button" class="swatch" data-color="#5B86C4" style="background:#5B86C4" aria-label="أزرق ياقوتي"></button>
+          <button type="button" class="swatch" data-color="#BA5466" style="background:#BA5466" aria-label="عنابي ملكي"></button>
+          <button type="button" class="swatch" data-color="#A6ADB8" style="background:#A6ADB8" aria-label="فضي تيتانيوم"></button>
         </div>
       </div>
     </div>

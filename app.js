@@ -2,13 +2,180 @@
   "use strict";
 
   const ICONS = {
-    bolt: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>',
-    shield: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>',
-    layers: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>',
-    sync: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"></path><path d="M16 16h5v5"></path></svg>',
-    bell: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"></path></svg>',
-    sparkles: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3L12 3Z"></path></svg>'
+    bolt: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>',
+    shield: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>',
+    layers: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>',
+    sync: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"></path><path d="M16 16h5v5"></path></svg>',
+    bell: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"></path></svg>',
+    sparkles: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3L12 3Z"></path></svg>'
   };
+
+  function phoneNav(active) {
+    return `
+      <div class="mk-nav" aria-hidden="true">
+        <div class="mk-nav-item${active === "home" ? " active" : ""}">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6h-5v6H4a1 1 0 0 1-1-1z"/></svg>
+          <span>الرئيسية</span>
+        </div>
+        <div class="mk-nav-item${active === "stats" ? " active" : ""}">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+          <span>الأداء</span>
+        </div>
+        <div class="mk-nav-item${active === "spaces" ? " active" : ""}">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          <span>المساحات</span>
+        </div>
+        <div class="mk-nav-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20a8 8 0 0 1 16 0"/></svg>
+          <span>حسابي</span>
+        </div>
+      </div>`;
+  }
+
+  function statusBar() {
+    return `<div class="mk-status" aria-hidden="true"><span>9:41</span><span>5G • 100%</span></div>`;
+  }
+
+  function buildMockup(type, appName) {
+    const initial = (appName || "و").trim().charAt(0) || "و";
+    const safeName = escapeHtml(appName || "وِسام");
+
+    if (type === "mockup-analytics") {
+      return `
+        <div class="mk">
+          ${statusBar()}
+          <div class="mk-head">
+            <div>
+              <span class="mk-greet-sub">تحليل الأداء</span>
+              <span class="mk-greet-title">مؤشرات الإنجاز</span>
+            </div>
+            <div class="mk-seg"><span class="on">أسبوع</span><span>شهر</span></div>
+          </div>
+          <div class="mk-chart-card">
+            <svg viewBox="0 0 240 112" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <defs>
+                <linearGradient id="mkGoldFill" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="currentColor" stop-opacity="0.32"/>
+                  <stop offset="100%" stop-color="currentColor" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <g style="color: var(--accent)">
+                <line x1="8" y1="24" x2="232" y2="24" stroke="rgba(255,255,255,0.06)" stroke-dasharray="3 3"/>
+                <line x1="8" y1="56" x2="232" y2="56" stroke="rgba(255,255,255,0.06)" stroke-dasharray="3 3"/>
+                <line x1="8" y1="88" x2="232" y2="88" stroke="rgba(255,255,255,0.08)"/>
+                <path d="M12 78 C46 72, 60 44, 92 50 C124 56, 138 26, 170 30 C196 34, 212 14, 228 16 L228 96 L12 96 Z" fill="url(#mkGoldFill)"/>
+                <path d="M12 78 C46 72, 60 44, 92 50 C124 56, 138 26, 170 30 C196 34, 212 14, 228 16" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+                <circle cx="92" cy="50" r="3.5" fill="#11100D" stroke="currentColor" stroke-width="2"/>
+                <circle cx="170" cy="30" r="3.5" fill="#11100D" stroke="currentColor" stroke-width="2"/>
+                <circle cx="228" cy="16" r="4.5" fill="currentColor"/>
+              </g>
+            </svg>
+          </div>
+          <div class="mk-stat-pair">
+            <div class="mk-stat-mini">
+              <div class="mk-card-label">جلسات التركيز</div>
+              <div class="mk-stat-num">248</div>
+              <div class="mk-stat-delta">+14% هذا الأسبوع</div>
+            </div>
+            <div class="mk-stat-mini">
+              <div class="mk-card-label">معدل الالتزام</div>
+              <div class="mk-stat-num">96%</div>
+              <div class="mk-stat-delta">أعلى مستوى</div>
+            </div>
+          </div>
+          <div class="mk-section-lbl"><span>أحدث الإنجازات</span><em>عرض الكل</em></div>
+          <div class="mk-list">
+            <div class="mk-row"><span class="mk-check">✓</span><div class="mk-row-text"><span class="mk-row-title">إغلاق خطة الربع الأول</span><span class="mk-row-meta">منذ ساعتين • مكتمل</span></div></div>
+            <div class="mk-row"><span class="mk-check">✓</span><div class="mk-row-text"><span class="mk-row-title">مراجعة مؤشرات النمو</span><span class="mk-row-meta">اليوم • ١٠:٣٠ صباحاً</span></div></div>
+            <div class="mk-row"><span class="mk-check">✓</span><div class="mk-row-text"><span class="mk-row-title">تحديث التقرير التنفيذي</span><span class="mk-row-meta">أمس • معتمد</span></div></div>
+          </div>
+          ${phoneNav("stats")}
+        </div>`;
+    }
+
+    if (type === "mockup-spaces") {
+      return `
+        <div class="mk">
+          ${statusBar()}
+          <div class="mk-head">
+            <div>
+              <span class="mk-greet-sub">تنظيم شخصي</span>
+              <span class="mk-greet-title">المساحات المختارة</span>
+            </div>
+            <div class="mk-avatar">${escapeHtml(initial)}</div>
+          </div>
+          <div class="mk-search">
+            <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <span>ابحث في المشاريع والأفكار...</span>
+          </div>
+          <div class="mk-pills">
+            <span class="on">الكل</span>
+            <span>المشاريع</span>
+            <span>الأفكار</span>
+            <span>الأرشيف</span>
+          </div>
+          <div class="mk-featured">
+            <span class="mk-featured-kicker">مجموعة مميزة</span>
+            <span class="mk-featured-title">مساحة الإطلاق الرسمي</span>
+            <span class="mk-featured-sub">٦ ملفات • آخر تحديث اليوم</span>
+          </div>
+          <div class="mk-mini-grid">
+            <div class="mk-mini-card">
+              <div class="mk-mini-dot">✦</div>
+              <div><strong>مذكرة الصباح</strong><span>أهداف الأسبوع</span></div>
+            </div>
+            <div class="mk-mini-card">
+              <div class="mk-mini-dot">◈</div>
+              <div><strong>خطة التوسّع</strong><span>الربع القادم</span></div>
+            </div>
+            <div class="mk-mini-card">
+              <div class="mk-mini-dot">◎</div>
+              <div><strong>الهوية البصرية</strong><span>الألوان والخطوط</span></div>
+            </div>
+            <div class="mk-mini-card">
+              <div class="mk-mini-dot">◇</div>
+              <div><strong>ملاحظات العملاء</strong><span>١٢ عنصراً</span></div>
+            </div>
+          </div>
+          ${phoneNav("spaces")}
+        </div>`;
+    }
+
+    // Default: mockup-home
+    return `
+      <div class="mk">
+        ${statusBar()}
+        <div class="mk-head">
+          <div style="display:flex;align-items:center;gap:9px">
+            <div class="mk-avatar">${escapeHtml(initial)}</div>
+            <div>
+              <span class="mk-greet-sub">${safeName} • صباح الخير</span>
+              <span class="mk-greet-title">أولويات اليوم</span>
+            </div>
+          </div>
+          <div class="mk-bell">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+          </div>
+        </div>
+        <div class="mk-hero-card">
+          <div class="mk-hero-top">
+            <span class="mk-card-label">نسبة الإنجاز اليومي</span>
+            <span class="mk-pct">88%</span>
+          </div>
+          <div class="mk-hero-sub">١٤ من ١٦ أولوية مكتملة بنجاح</div>
+          <div class="mk-bar-track"><div class="mk-bar-fill"></div></div>
+          <div class="mk-hero-foot">متبقي أولويتان فقط لإتمام يومك</div>
+        </div>
+        <div class="mk-section-lbl"><span>قائمة التركيز</span><em>٤ مكتملة</em></div>
+        <div class="mk-list">
+          <div class="mk-row"><span class="mk-check">✓</span><div class="mk-row-text"><span class="mk-row-title">مراجعة خطة الإطلاق</span><span class="mk-row-meta">٠٩:٣٠ صباحاً • أولوية قصوى</span></div></div>
+          <div class="mk-row"><span class="mk-check">✓</span><div class="mk-row-text"><span class="mk-row-title">اعتماد النسخة النهائية</span><span class="mk-row-meta">١١:١٥ صباحاً • التصميم</span></div></div>
+          <div class="mk-row"><span class="mk-check">✓</span><div class="mk-row-text"><span class="mk-row-title">اجتماع الفريق التنفيذي</span><span class="mk-row-meta">٠٢:٠٠ ظهراً • تم الإنجاز</span></div></div>
+          <div class="mk-row"><span class="mk-check pending">•</span><div class="mk-row-text"><span class="mk-row-title">ملخص الأداء الأسبوعي</span><span class="mk-row-meta">٠٥:٠٠ مساءً • قيد التنفيذ</span></div></div>
+        </div>
+        ${phoneNav("home")}
+      </div>`;
+  }
 
   const baseConfig = structuredClone(window.APP_CONFIG || {});
   let cfg = structuredClone(baseConfig);
@@ -24,11 +191,11 @@
     el.textContent = msg;
     el.classList.add("show");
     clearTimeout(showToast._t);
-    showToast._t = setTimeout(() => el.classList.remove("show"), 2600);
+    showToast._t = setTimeout(() => el.classList.remove("show"), 2700);
   }
 
   function applyAccent(color) {
-    document.documentElement.style.setProperty("--accent", color || "#0F766E");
+    document.documentElement.style.setProperty("--accent", color || "#C9A45C");
   }
 
   function renderQr(containerId, targetUrl) {
@@ -38,15 +205,9 @@
       box.innerHTML = '<span style="font-size:11px;color:#64748B">QR</span>';
       return;
     }
-    const url =
-      targetUrl && targetUrl.startsWith("http")
-        ? targetUrl
-        : window.location.href && window.location.href.startsWith("http")
-          ? window.location.href
-          : "https://example.com/app.apk";
     try {
       const qr = window.qrcode(0, "M");
-      qr.addData(url);
+      qr.addData(targetUrl);
       qr.make();
       box.innerHTML = qr.createSvgTag({ scalable: true, margin: 1 });
     } catch (_) {
@@ -64,32 +225,40 @@
     }[ch]));
   }
 
+  function renderShotContent(s) {
+    if (s && s.src) {
+      return `<img src="${escapeHtml(s.src)}" alt="${escapeHtml(s.title)}" style="width:100%;height:100%;object-fit:cover" />`;
+    }
+    return buildMockup((s && s.type) || "mockup-home", cfg.name);
+  }
+
   function renderPage() {
-    document.title = `تحميل ${cfg.name} — الصفحة الرسمية`;
-    applyAccent(cfg.accentColor || "#0F766E");
+    document.title = `${cfg.name} (${cfg.englishName || "Wisam"}) — الصفحة الرسمية للتحميل`;
+    applyAccent(cfg.accentColor || "#C9A45C");
 
     // Brand & Hero
     $("nav-name").textContent = cfg.name;
+    $("nav-en").textContent = (cfg.englishName || "WISAM").toUpperCase();
     $("nav-icon").src = cfg.icon;
     $("hero-icon").src = cfg.icon;
     $("hero-category").textContent = cfg.category;
     $("hero-dev").textContent = cfg.developer;
     $("hero-title").textContent = cfg.name;
+    $("hero-wordmark").textContent = (cfg.englishName || "WISAM").toUpperCase();
     $("hero-tagline").textContent = cfg.tagline;
     $("hero-desc").textContent = cfg.description;
-    $("hero-btn-meta").textContent = `الإصدار ${cfg.version} • ${cfg.fileSize}`;
 
     const hasDirectApk = Boolean(cfg.apkUrl && /^https?:\/\//.test(cfg.apkUrl) && !cfg.isDemoApkLink);
     const isComingSoon = Boolean(cfg.apkComingSoon && !hasDirectApk);
 
-    const heroBtnLabel = $("hero-btn-label");
-    if (heroBtnLabel) {
-      heroBtnLabel.textContent = hasDirectApk ? "تحميل للأندرويد (APK)" : isComingSoon ? "قريباً — الإصدار الأول" : "تحميل للأندرويد (APK)";
-    }
+    $("hero-btn-label").textContent = hasDirectApk
+      ? "تحميل للأندرويد (APK)"
+      : isComingSoon
+        ? "قريباً — الإصدار التأسيسي"
+        : "تحميل للأندرويد (APK)";
     $("hero-btn-meta").textContent = `الإصدار ${cfg.version} • ${cfg.fileSize}`;
 
     [$("hero-apk-btn"), $("panel-apk-btn")].forEach((btn) => {
-      if (!btn) return;
       btn.href = hasDirectApk ? cfg.apkUrl : "#download-section";
       if (hasDirectApk) {
         btn.setAttribute("download", "");
@@ -99,13 +268,11 @@
       }
     });
 
-    if ($("panel-apk-btn")) {
-      $("panel-apk-btn").lastChild.textContent = hasDirectApk
-        ? " تحميل ملف APK الآن"
-        : isComingSoon
-          ? " ملف APK قيد التجهيز للنشر"
-          : " تحميل ملف APK الآن";
-    }
+    $("panel-apk-btn").lastChild.textContent = hasDirectApk
+      ? " تحميل ملف APK الرسمي الآن"
+      : isComingSoon
+        ? " ملف APK قيد التجهيز للنشر"
+        : " تحميل ملف APK الرسمي الآن";
 
     const webBtn = $("hero-web-btn");
     if (cfg.webAppUrl && cfg.webAppUrl.trim()) {
@@ -127,7 +294,6 @@
     $("meta-size").textContent = cfg.fileSize;
     $("meta-android").textContent = cfg.minAndroid.replace(/\s*أو أحدث/, "+");
     $("meta-price").textContent = cfg.priceLabel || "مجاني";
-
     $("demo-banner").style.display = isComingSoon ? "flex" : "none";
 
     // Download Panel
@@ -146,10 +312,9 @@
       $("hash-box").style.display = "none";
     }
 
-    // Hero primary screen
-    if (cfg.screenshots && cfg.screenshots.length > 0) {
-      $("hero-screen").src = cfg.screenshots[0].src;
-    }
+    // Hero phone mockup
+    const primaryShot = (cfg.screenshots && cfg.screenshots[0]) || { type: "mockup-home" };
+    $("hero-screen-slot").innerHTML = renderShotContent(primaryShot);
 
     // QR codes
     const qrTarget = hasDirectApk
@@ -172,13 +337,13 @@
       )
       .join("");
 
-    // Screenshots
+    // Screenshots Gallery
     $("screenshots-grid").innerHTML = (cfg.screenshots || [])
       .map(
         (s, idx) => `
-      <figure class="shot-card reveal" data-shot-index="${idx}" tabindex="0" role="button" aria-label="تكبير صورة ${escapeHtml(s.title)}">
+      <figure class="shot-card reveal" data-shot-index="${idx}" tabindex="0" role="button" aria-label="عرض شاشة ${escapeHtml(s.title)}">
         <div class="shot-img-wrap">
-          <img src="${escapeHtml(s.src)}" alt="${escapeHtml(s.title)}" loading="lazy" />
+          <div class="shot-screen-slot">${renderShotContent(s)}</div>
         </div>
         <figcaption class="shot-caption">
           <strong>${escapeHtml(s.title)}</strong>
@@ -223,7 +388,6 @@
       )
       .join("");
 
-    // Set initial open FAQ height
     document.querySelectorAll(".faq-item.open .faq-a").forEach((el) => {
       el.style.maxHeight = el.scrollHeight + "px";
     });
@@ -247,13 +411,11 @@
   }
 
   function bindDynamicEvents() {
-    // Screenshots lightbox
     document.querySelectorAll("[data-shot-index]").forEach((card) => {
       const open = () => {
         const s = cfg.screenshots[Number(card.dataset.shotIndex)];
         if (!s) return;
-        $("lightbox-img").src = s.src;
-        $("lightbox-img").alt = s.title;
+        $("lightbox-slot").innerHTML = renderShotContent(s);
         $("lightbox-caption").textContent = `${s.title} — ${s.caption}`;
         $("lightbox").classList.add("open");
       };
@@ -266,7 +428,6 @@
       });
     });
 
-    // FAQ accordion
     document.querySelectorAll(".faq-q").forEach((btn) => {
       btn.addEventListener("click", () => {
         const item = btn.parentElement;
@@ -294,21 +455,20 @@
           }
         });
       },
-      { threshold: 0.12 }
+      { threshold: 0.1 }
     );
     items.forEach((el) => io.observe(el));
     isLiveUpdate = true;
   }
 
-  // Theme toggle
+  // Theme toggle (defaults to luxury dark obsidian)
   function initTheme() {
-    const saved = localStorage.getItem("app_site_theme");
-    const theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-    setTheme(theme);
+    const saved = localStorage.getItem("wisam_site_theme");
+    setTheme(saved || "dark");
     $("theme-toggle-btn").addEventListener("click", () => {
       const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
       setTheme(next);
-      localStorage.setItem("app_site_theme", next);
+      localStorage.setItem("wisam_site_theme", next);
     });
   }
 
@@ -319,7 +479,7 @@
     $("theme-icon-sun").style.display = isDark ? "block" : "none";
   }
 
-  // Lightbox close
+  // Lightbox
   $("lightbox-close").addEventListener("click", () => $("lightbox").classList.remove("open"));
   $("lightbox").addEventListener("click", (e) => {
     if (e.target === $("lightbox")) $("lightbox").classList.remove("open");
@@ -331,7 +491,7 @@
     }
   });
 
-  // Copy page link & hash
+  // Copy
   $("copy-link-btn").addEventListener("click", async () => {
     try {
       await navigator.clipboard.writeText(window.location.href);
@@ -350,19 +510,13 @@
     }
   });
 
-  // Handle pre-release / demo APK click gracefully
+  // APK button feedback
   [$("hero-apk-btn"), $("panel-apk-btn")].forEach((btn) => {
     btn.addEventListener("click", (e) => {
       const hasDirectApk = Boolean(cfg.apkUrl && /^https?:\/\//.test(cfg.apkUrl) && !cfg.isDemoApkLink);
-      if (!hasDirectApk) {
-        if (cfg.apkComingSoon) {
-          e.preventDefault();
-          showToast("الإصدار الأول قيد التجهيز — سيتم تفعيل التحميل فور النشر");
-        } else if (cfg.isDemoApkLink) {
-          e.preventDefault();
-          openDrawer();
-          showToast("أضف رابط ملف الـ APK الحقيقي أولاً من لوحة التخصيص");
-        }
+      if (!hasDirectApk && cfg.apkComingSoon) {
+        e.preventDefault();
+        showToast("الإصدار التأسيسي قيد التجهيز — سيتم تفعيل التحميل فور النشر");
       }
     });
   });
@@ -383,6 +537,7 @@
 
   function fillDrawer() {
     $("cfg-name").value = cfg.name;
+    $("cfg-en").value = cfg.englishName || "";
     $("cfg-tagline").value = cfg.tagline;
     $("cfg-desc").value = cfg.description;
     $("cfg-category").value = cfg.category;
@@ -391,7 +546,7 @@
     $("cfg-size").value = cfg.fileSize;
     $("cfg-android").value = cfg.minAndroid;
     $("cfg-email").value = cfg.email;
-    $("cfg-apk").value = cfg.isDemoApkLink ? "" : cfg.apkUrl;
+    $("cfg-apk").value = cfg.apkUrl || "";
     $("cfg-web").value = cfg.webAppUrl || "";
     updateSwatchState();
   }
@@ -402,8 +557,9 @@
     });
   }
 
-  const bindings = [
+  [
     ["cfg-name", "name"],
+    ["cfg-en", "englishName"],
     ["cfg-tagline", "tagline"],
     ["cfg-desc", "description"],
     ["cfg-category", "category"],
@@ -413,9 +569,7 @@
     ["cfg-android", "minAndroid"],
     ["cfg-email", "email"],
     ["cfg-web", "webAppUrl"]
-  ];
-
-  bindings.forEach(([id, key]) => {
+  ].forEach(([id, key]) => {
     $(id).addEventListener("input", (e) => {
       cfg[key] = e.target.value;
       renderPage();
@@ -424,15 +578,9 @@
 
   $("cfg-apk").addEventListener("input", (e) => {
     const val = e.target.value.trim();
-    if (val) {
-      cfg.apkUrl = val;
-      cfg.isDemoApkLink = false;
-      cfg.apkComingSoon = false;
-    } else {
-      cfg.apkUrl = "";
-      cfg.isDemoApkLink = false;
-      cfg.apkComingSoon = true;
-    }
+    cfg.apkUrl = val;
+    cfg.isDemoApkLink = false;
+    cfg.apkComingSoon = !val;
     renderPage();
   });
 
@@ -452,11 +600,11 @@
     cfg = structuredClone(baseConfig);
     fillDrawer();
     renderPage();
-    showToast("تمت إعادة البيانات الافتراضية");
+    showToast("تمت إعادة إعدادات وِسام الافتراضية");
   });
 
   $("download-config-btn").addEventListener("click", () => {
-    const content = `/**\n * ملف إعدادات التطبيق — تم إنشاؤه من لوحة التخصيص\n */\nwindow.APP_CONFIG = ${JSON.stringify(cfg, null, 2)};\n`;
+    const content = `/**\n * إعدادات التطبيق — تم إنشاؤها من لوحة التخصيص\n */\nwindow.APP_CONFIG = ${JSON.stringify(cfg, null, 2)};\n`;
     const blob = new Blob([content], { type: "application/javascript;charset=utf-8" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
@@ -466,7 +614,7 @@
     a.click();
     a.remove();
     URL.revokeObjectURL(url);
-    showToast("تم تحميل config.js — استبدله داخل مجلد الموقع ✓");
+    showToast("تم تحميل config.js بنجاح ✓");
   });
 
   initTheme();
