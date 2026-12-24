@@ -79,17 +79,33 @@
     $("hero-desc").textContent = cfg.description;
     $("hero-btn-meta").textContent = `الإصدار ${cfg.version} • ${cfg.fileSize}`;
 
-    const isDirectApk = cfg.apkUrl && /^https?:\/\//.test(cfg.apkUrl) && !cfg.isDemoApkLink;
+    const hasDirectApk = Boolean(cfg.apkUrl && /^https?:\/\//.test(cfg.apkUrl) && !cfg.isDemoApkLink);
+    const isComingSoon = Boolean(cfg.apkComingSoon && !hasDirectApk);
+
+    const heroBtnLabel = $("hero-btn-label");
+    if (heroBtnLabel) {
+      heroBtnLabel.textContent = hasDirectApk ? "تحميل للأندرويد (APK)" : isComingSoon ? "قريباً — الإصدار الأول" : "تحميل للأندرويد (APK)";
+    }
+    $("hero-btn-meta").textContent = `الإصدار ${cfg.version} • ${cfg.fileSize}`;
+
     [$("hero-apk-btn"), $("panel-apk-btn")].forEach((btn) => {
       if (!btn) return;
-      btn.href = cfg.apkUrl || "#download-section";
-      if (isDirectApk) {
+      btn.href = hasDirectApk ? cfg.apkUrl : "#download-section";
+      if (hasDirectApk) {
         btn.setAttribute("download", "");
         btn.setAttribute("rel", "noopener");
       } else {
         btn.removeAttribute("download");
       }
     });
+
+    if ($("panel-apk-btn")) {
+      $("panel-apk-btn").lastChild.textContent = hasDirectApk
+        ? " تحميل ملف APK الآن"
+        : isComingSoon
+          ? " ملف APK قيد التجهيز للنشر"
+          : " تحميل ملف APK الآن";
+    }
 
     const webBtn = $("hero-web-btn");
     if (cfg.webAppUrl && cfg.webAppUrl.trim()) {
@@ -112,7 +128,7 @@
     $("meta-android").textContent = cfg.minAndroid.replace(/\s*أو أحدث/, "+");
     $("meta-price").textContent = cfg.priceLabel || "مجاني";
 
-    $("demo-banner").style.display = cfg.isDemoApkLink ? "flex" : "none";
+    $("demo-banner").style.display = isComingSoon ? "flex" : "none";
 
     // Download Panel
     $("panel-icon").src = cfg.icon;
@@ -136,8 +152,13 @@
     }
 
     // QR codes
-    renderQr("hero-qr", isDirectApk ? cfg.apkUrl : window.location.href);
-    renderQr("panel-qr", isDirectApk ? cfg.apkUrl : window.location.href);
+    const qrTarget = hasDirectApk
+      ? cfg.apkUrl
+      : window.location.href.startsWith("http")
+        ? window.location.href
+        : "https://b83257227-cmyk.github.io/app-download-site/";
+    renderQr("hero-qr", qrTarget);
+    renderQr("panel-qr", qrTarget);
 
     // Features
     $("features-grid").innerHTML = (cfg.features || [])
@@ -210,7 +231,16 @@
     // Footer
     $("footer-name").textContent = cfg.name;
     $("footer-year").textContent = String(new Date().getFullYear());
-    $("footer-email").href = `mailto:${cfg.email}`;
+    const footerLink = $("footer-email");
+    if (cfg.contactUrl) {
+      footerLink.href = cfg.contactUrl;
+      footerLink.setAttribute("target", "_blank");
+      footerLink.setAttribute("rel", "noopener");
+    } else {
+      footerLink.href = `mailto:${cfg.email}`;
+      footerLink.removeAttribute("target");
+      footerLink.removeAttribute("rel");
+    }
 
     bindDynamicEvents();
     observeReveals();
@@ -320,13 +350,19 @@
     }
   });
 
-  // Handle demo APK click gracefully
+  // Handle pre-release / demo APK click gracefully
   [$("hero-apk-btn"), $("panel-apk-btn")].forEach((btn) => {
     btn.addEventListener("click", (e) => {
-      if (cfg.isDemoApkLink && (!cfg.apkUrl || cfg.apkUrl === "#download-section")) {
-        e.preventDefault();
-        openDrawer();
-        showToast("أضف رابط ملف الـ APK الحقيقي أولاً من لوحة التخصيص");
+      const hasDirectApk = Boolean(cfg.apkUrl && /^https?:\/\//.test(cfg.apkUrl) && !cfg.isDemoApkLink);
+      if (!hasDirectApk) {
+        if (cfg.apkComingSoon) {
+          e.preventDefault();
+          showToast("الإصدار الأول قيد التجهيز — سيتم تفعيل التحميل فور النشر");
+        } else if (cfg.isDemoApkLink) {
+          e.preventDefault();
+          openDrawer();
+          showToast("أضف رابط ملف الـ APK الحقيقي أولاً من لوحة التخصيص");
+        }
       }
     });
   });
@@ -391,9 +427,11 @@
     if (val) {
       cfg.apkUrl = val;
       cfg.isDemoApkLink = false;
+      cfg.apkComingSoon = false;
     } else {
-      cfg.apkUrl = "#download-section";
-      cfg.isDemoApkLink = true;
+      cfg.apkUrl = "";
+      cfg.isDemoApkLink = false;
+      cfg.apkComingSoon = true;
     }
     renderPage();
   });
