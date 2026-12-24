@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية</title>
+  <meta name="description" content="سياسة الخصوصية الخاصة بالتطبيق وطريقة التعامل مع البيانات وحمايتها." />
+  <link rel="icon" type="image/png" href="assets/app-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img id="p-icon" src="assets/app-icon.webp" alt="أيقونة التطبيق" width="38" height="38" />
+        <span id="p-name">اسم تطبيقك</span>
+      </a>
+      <a class="btn btn-secondary btn-sm" href="index.html">العودة لصفحة التحميل</a>
+    </div>
+  </header>
+
+  <main class="container doc-wrap">
+    <article class="doc-card">
+      <h1>سياسة الخصوصية</h1>
+      <p class="doc-meta">تطبيق <strong id="p-app-name">اسم تطبيقك</strong> • آخر تحديث: <span id="p-updated">ديسمبر 2026</span></p>
+      <div id="p-sections"></div>
+      <h2>التواصل معنا</h2>
+      <p>لأي استفسار أو طلب متعلق ببياناتك، تواصل معنا على البريد الإلكتروني: <a id="p-email" href="mailto:support@example.com" style="color:var(--accent);font-weight:700;direction:ltr;display:inline-block">support@example.com</a></p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong id="p-footer-name">اسم تطبيقك</strong> — جميع الحقوق محفوظة</div>
+      <div class="footer-links">
+        <a href="index.html">الرئيسية</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script>
+    (function () {
+      const cfg = window.APP_CONFIG || {};
+      const esc = (s) => String(s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+      if (cfg.accentColor) document.documentElement.style.setProperty("--accent", cfg.accentColor);
+      document.title = `سياسة الخصوصية — ${cfg.name || "التطبيق"}`;
+      document.getElementById("p-icon").src = cfg.icon || "assets/app-icon.webp";
+      document.getElementById("p-name").textContent = cfg.name || "";
+      document.getElementById("p-app-name").textContent = cfg.name || "";
+      document.getElementById("p-footer-name").textContent = cfg.name || "";
+      document.getElementById("p-updated").textContent = (cfg.privacy && cfg.privacy.lastUpdated) || "";
+      const emailEl = document.getElementById("p-email");
+      emailEl.textContent = cfg.email || "";
+      emailEl.href = `mailto:${cfg.email || ""}`;
+      const sections = (cfg.privacy && cfg.privacy.sections) || [];
+      document.getElementById("p-sections").innerHTML = sections
+        .map((sec) => `<h2>${esc(sec.title)}</h2><p>${esc(sec.body)}</p>`)
+        .join("");
+      const saved = localStorage.getItem("app_site_theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    })();
+  </script>
+</body>
+</html>

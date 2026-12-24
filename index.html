@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تحميل التطبيق — الصفحة الرسمية</title>
+  <meta name="description" content="حمّل أحدث إصدار رسمي من التطبيق مباشرة لأجهزة أندرويد بصيغة APK أو استخدم نسخة الويب مجاناً." />
+  <meta property="og:title" content="تحميل التطبيق — الصفحة الرسمية" />
+  <meta property="og:description" content="نسخة رسمية، خفيفة، وآمنة للتحميل المباشر مع تحديثات مستمرة." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/app-icon.png" />
+  <link rel="icon" type="image/png" href="assets/app-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">انتقل للمحتوى الرئيسي</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" id="brand-link">
+        <img id="nav-icon" src="assets/app-icon.webp" alt="أيقونة التطبيق" width="38" height="38" />
+        <span id="nav-name">اسم تطبيقك</span>
+      </a>
+
+      <nav class="nav-links" aria-label="التنقل الرئيسي">
+        <a href="#features">المميزات</a>
+        <a href="#screenshots">صور التطبيق</a>
+        <a href="#download-section">التحميل والتثبيت</a>
+        <a href="#changelog">التحديثات</a>
+        <a href="#faq">الأسئلة الشائعة</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="open-customizer-btn" class="icon-btn" type="button" aria-label="تخصيص بيانات الموقع" title="تخصيص بيانات التطبيق">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 20h9"></path>
+            <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"></path>
+          </svg>
+          <span class="btn-label">تخصيص</span>
+        </button>
+
+        <button id="theme-toggle-btn" class="icon-btn" type="button" aria-label="تبديل المظهر الفاتح والداكن" title="تبديل المظهر">
+          <svg id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+          <svg id="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="app-identity">
+            <img id="hero-icon" class="hero-icon" src="assets/app-icon.webp" alt="شعار التطبيق" width="72" height="72" />
+            <div class="identity-meta">
+              <span id="hero-category" class="identity-category">الإنتاجية والأدوات</span>
+              <span id="hero-dev" class="identity-dev">اسم المطور أو الفريق</span>
+            </div>
+          </div>
+
+          <h1 id="hero-title">اسم تطبيقك</h1>
+          <p id="hero-tagline" class="hero-tagline">نظّم يومك وتابع إنجازك بسهولة وسرعة في مكان واحد</p>
+          <p id="hero-desc" class="hero-desc"></p>
+
+          <div class="cta-row">
+            <a id="hero-apk-btn" class="btn btn-primary" href="#download-section">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>
+                تحميل للأندرويد (APK)
+                <small id="hero-btn-meta" class="cta-sub">الإصدار 1.0.0 • 18.4 MB</small>
+              </span>
+            </a>
+
+            <a id="hero-web-btn" class="btn btn-secondary" href="#" target="_blank" rel="noopener" style="display:none">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+              افتح نسخة الويب
+            </a>
+
+            <button id="copy-link-btn" class="btn btn-ghost" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              نسخ رابط الصفحة
+            </button>
+          </div>
+
+          <div class="meta-strip" role="list" aria-label="معلومات الإصدار">
+            <div class="meta-item" role="listitem">
+              <span class="meta-label">الإصدار</span>
+              <span id="meta-version" class="meta-value" dir="ltr">v1.0.0</span>
+            </div>
+            <div class="meta-item" role="listitem">
+              <span class="meta-label">الحجم</span>
+              <span id="meta-size" class="meta-value" dir="ltr">18.4 MB</span>
+            </div>
+            <div class="meta-item" role="listitem">
+              <span class="meta-label">أندرويد</span>
+              <span id="meta-android" class="meta-value">8.0+</span>
+            </div>
+            <div class="meta-item" role="listitem">
+              <span class="meta-label">السعر</span>
+              <span id="meta-price" class="meta-value">مجاني</span>
+            </div>
+          </div>
+
+          <div id="demo-banner" class="demo-banner" style="display:none">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
+            <span>هذه بيانات تجريبية — اضغط "تخصيص" أو عدّل ملف <code>config.js</code> لإضافة اسم تطبيقك ورابط الـ APK.</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="phone-frame" aria-label="معاينة واجهة التطبيق">
+            <div class="phone-screen">
+              <img id="hero-screen" src="assets/screen-home.webp" alt="لقطة شاشة للواجهة الرئيسية للتطبيق" />
+            </div>
+          </div>
+
+          <div class="qr-float" aria-label="رمز QR لتحميل التطبيق">
+            <div id="hero-qr" class="qr-box"></div>
+            <p class="qr-title">امسح للتحميل</p>
+            <p class="qr-sub">مباشرة على هاتفك</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <h2>ليش تستخدم التطبيق؟</h2>
+          <p>كل اللي تحتاجه في تجربة واحدة سريعة وبسيطة بدون تعقيد.</p>
+        </div>
+        <div id="features-grid" class="features-grid"></div>
+      </div>
+    </section>
+
+    <!-- Screenshots -->
+    <section class="section section-alt" id="screenshots">
+      <div class="container">
+        <div class="section-head center">
+          <h2>جولة داخل التطبيق</h2>
+          <p>اضغط على أي صورة لعرضها بالحجم الكامل.</p>
+        </div>
+        <div id="screenshots-grid" class="screenshots-grid"></div>
+      </div>
+    </section>
+
+    <!-- Download & Installation Guide -->
+    <section class="section" id="download-section">
+      <div class="container">
+        <div class="section-head">
+          <h2>التحميل وطريقة التثبيت</h2>
+          <p>ثبّت النسخة الرسمية على هاتفك الأندرويد في أقل من دقيقة.</p>
+        </div>
+
+        <div class="download-grid">
+          <div class="download-panel reveal">
+            <div class="download-panel-head">
+              <img id="panel-icon" src="assets/app-icon.webp" alt="أيقونة التطبيق" width="56" height="56" />
+              <div>
+                <h3 id="panel-name">اسم تطبيقك</h3>
+                <span id="panel-subtitle">النسخة الرسمية لنظام أندرويد</span>
+              </div>
+            </div>
+
+            <ul class="spec-list">
+              <li>
+                <span class="spec-key">رقم الإصدار</span>
+                <span id="spec-version" class="spec-val">1.0.0</span>
+              </li>
+              <li>
+                <span class="spec-key">تاريخ التحديث</span>
+                <span id="spec-date" class="spec-val" style="direction:rtl">ديسمبر 2026</span>
+              </li>
+              <li>
+                <span class="spec-key">حجم الملف</span>
+                <span id="spec-size" class="spec-val">18.4 MB</span>
+              </li>
+              <li>
+                <span class="spec-key">النظام المطلوب</span>
+                <span id="spec-android" class="spec-val" style="direction:rtl">Android 8.0 أو أحدث</span>
+              </li>
+              <li>
+                <span class="spec-key">معرّف الحزمة</span>
+                <span id="spec-package" class="spec-val">com.example.yourapp</span>
+              </li>
+            </ul>
+
+            <div class="panel-actions">
+              <a id="panel-apk-btn" class="btn btn-primary" href="#download-section">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                تحميل ملف APK الآن
+              </a>
+              <a id="panel-ios-btn" class="btn btn-secondary" href="#" target="_blank" rel="noopener" style="display:none">
+                تحميل لآيفون (App Store / TestFlight)
+              </a>
+            </div>
+
+            <div id="hash-box" class="hash-box" style="display:none">
+              <span class="hash-text" id="hash-value"></span>
+              <button id="copy-hash-btn" class="btn btn-ghost btn-sm" type="button">نسخ SHA-256</button>
+            </div>
+
+            <div class="inline-qr-row">
+              <div id="panel-qr" class="qr-box"></div>
+              <div class="inline-qr-text">
+                <strong>بتتصفح من الكمبيوتر؟</strong>
+                <span>وجّه كاميرا هاتفك لرمز QR لفتح رابط التحميل مباشرة بدون ما تنقل الملف.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="steps-list">
+            <article class="step-card reveal">
+              <div class="step-num">1</div>
+              <div>
+                <h3>حمّل ملف APK</h3>
+                <p>اضغط على زر "تحميل ملف APK الآن" وانتظر حتى يكتمل تنزيل الملف على هاتفك الأندرويد.</p>
+              </div>
+            </article>
+
+            <article class="step-card reveal">
+              <div class="step-num">2</div>
+              <div>
+                <h3>اسمح بالتثبيت من المتصفح</h3>
+                <p>عند فتح الملف، لو ظهرت رسالة "تثبيت التطبيقات غير المعروفة"، اضغط <strong>الإعدادات</strong> ثم فعّل خيار السماح للمتصفح الذي استخدمته.</p>
+              </div>
+            </article>
+
+            <article class="step-card reveal">
+              <div class="step-num">3</div>
+              <div>
+                <h3>اضغط تثبيت وابدأ الاستخدام</h3>
+                <p>ارجع واضغط <strong>تثبيت (Install)</strong>، وخلال ثوانٍ سيظهر التطبيق على شاشتك الرئيسية جاهزاً للعمل.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Changelog -->
+    <section class="section section-alt" id="changelog">
+      <div class="container">
+        <div class="section-head">
+          <h2>سجل التحديثات</h2>
+          <p>تابع آخر الإضافات والتحسينات في كل إصدار.</p>
+        </div>
+        <div id="changelog-list" class="changelog-list"></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head center">
+          <h2>الأسئلة الشائعة</h2>
+          <p>إجابات سريعة لأكثر الأسئلة حول التحميل والتثبيت والتحديث.</p>
+        </div>
+        <div id="faq-list" class="faq-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong id="footer-name">اسم تطبيقك</strong>
+        <span> — جميع الحقوق محفوظة © <span id="footer-year">2026</span></span>
+      </div>
+      <div class="footer-links">
+        <a href="privacy.html">سياسة الخصوصية</a>
+        <a id="footer-email" href="mailto:support@example.com">تواصل معنا</a>
+        <a href="#top">العودة للأعلى</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="عرض صورة التطبيق">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="إغلاق">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Live Customizer Drawer -->
+  <div id="drawer-backdrop" class="drawer-backdrop"></div>
+  <aside id="customizer-drawer" class="drawer" aria-label="تخصيص بيانات التطبيق" aria-hidden="true">
+    <div class="drawer-head">
+      <h2>تخصيص بيانات التطبيق</h2>
+      <button id="close-customizer-btn" class="icon-btn" type="button" aria-label="إغلاق لوحة التخصيص">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <p class="drawer-note">جرّب بيانات تطبيقك وشاهد النتيجة فوراً، ثم اضغط "تحميل config.js" واستبدل الملف داخل مجلد الموقع.</p>
+
+      <div class="field">
+        <label for="cfg-name">اسم التطبيق</label>
+        <input id="cfg-name" type="text" />
+      </div>
+      <div class="field">
+        <label for="cfg-tagline">وصف مختصر (سطر واحد)</label>
+        <input id="cfg-tagline" type="text" />
+      </div>
+      <div class="field">
+        <label for="cfg-desc">وصف التطبيق</label>
+        <textarea id="cfg-desc" rows="3"></textarea>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="cfg-category">التصنيف</label>
+          <input id="cfg-category" type="text" />
+        </div>
+        <div class="field">
+          <label for="cfg-dev">اسم المطور</label>
+          <input id="cfg-dev" type="text" />
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="cfg-version">رقم الإصدار</label>
+          <input id="cfg-version" type="text" dir="ltr" />
+        </div>
+        <div class="field">
+          <label for="cfg-size">حجم الملف</label>
+          <input id="cfg-size" type="text" dir="ltr" />
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="cfg-android">أقل إصدار أندرويد</label>
+          <input id="cfg-android" type="text" />
+        </div>
+        <div class="field">
+          <label for="cfg-email">بريد الدعم</label>
+          <input id="cfg-email" type="email" dir="ltr" />
+        </div>
+      </div>
+      <div class="field">
+        <label for="cfg-apk">رابط ملف الـ APK المباشر</label>
+        <input id="cfg-apk" type="url" dir="ltr" placeholder="https://github.com/user/repo/releases/latest/download/app.apk" />
+      </div>
+      <div class="field">
+        <label for="cfg-web">رابط نسخة الويب (اختياري — مثل Floot)</label>
+        <input id="cfg-web" type="url" dir="ltr" placeholder="https://yourapp.floot.app" />
+      </div>
+      <div class="field">
+        <label>لون الهوية الرئيسي</label>
+        <div class="color-swatches" id="color-swatches">
+          <button type="button" class="swatch" data-color="#0F766E" style="background:#0F766E" aria-label="أخضر زمردي"></button>
+          <button type="button" class="swatch" data-color="#0369A1" style="background:#0369A1" aria-label="أزرق سماوي"></button>
+          <button type="button" class="swatch" data-color="#1D4ED8" style="background:#1D4ED8" aria-label="أزرق ملكي"></button>
+          <button type="button" class="swatch" data-color="#B45309" style="background:#B45309" aria-label="كهرماني"></button>
+          <button type="button" class="swatch" data-color="#BE123C" style="background:#BE123C" aria-label="عنابي"></button>
+          <button type="button" class="swatch" data-color="#1E293B" style="background:#1E293B" aria-label="رمادي داكن"></button>
+        </div>
+      </div>
+    </div>
+    <div class="drawer-foot">
+      <button id="download-config-btn" class="btn btn-primary btn-sm" type="button">تحميل config.js</button>
+      <button id="reset-config-btn" class="btn btn-ghost btn-sm" type="button">إعادة ضبط</button>
+    </div>
+  </aside>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/qrcode.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
