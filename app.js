@@ -321,7 +321,7 @@
       ? cfg.apkUrl
       : window.location.href.startsWith("http")
         ? window.location.href
-        : "https://b83257227-cmyk.github.io/app-download-site/";
+        : "https://b83257227-cmyk.github.io/wisam/";
     renderQr("hero-qr", qrTarget);
     renderQr("panel-qr", qrTarget);
 

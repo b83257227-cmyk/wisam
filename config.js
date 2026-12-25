@@ -12,22 +12,22 @@ window.APP_CONFIG = {
   category: "إصدار فاخر • الإنتاجية وتنظيم الوقت",
   developer: "دار وِسام للتطبيقات",
   email: "contact@wisam-app.com",
-  contactUrl: "https://github.com/b83257227-cmyk/app-download-site/issues",
+  contactUrl: "https://github.com/b83257227-cmyk/wisam/issues",
   accentColor: "#C9A45C", // ذهب شامبانيا مصقول
 
   // بيانات الإصدار والتحميل (Android APK)
   version: "1.0.0",
   buildNumber: "1",
   releaseDate: "ديسمبر 2026",
-  fileSize: "18.4 MB",
+  fileSize: "450 KB",
   minAndroid: "8.0 أو أحدث",
   packageName: "app.wisam.mobile",
   priceLabel: "مجاني",
-  sha256: "",
+  sha256: "5b7cb60f639d798c2bbd866f52cc222d6ed069fd3b544c96130ba4dc7ac38d79",
 
   // روابط التحميل
-  apkUrl: "",
-  apkComingSoon: true,
+  apkUrl: "https://b83257227-cmyk.github.io/wisam/wisam.apk",
+  apkComingSoon: false,
   isDemoApkLink: false,
   webAppUrl: "",
   iosUrl: "",
@@ -91,7 +91,7 @@ window.APP_CONFIG = {
     {
       version: "1.0.0",
       date: "ديسمبر 2026",
-      badge: "الإصدار التأسيسي",
+      badge: "متاح للتحميل",
       notes: [
         "إطلاق الهوية البصرية الكاملة لتطبيق وِسام باللون الأسود المطفي والذهب المصقول.",
         "بناء شاشة الأولويات اليومية مع مؤشر الإنجاز الفوري.",
@@ -104,8 +104,8 @@ window.APP_CONFIG = {
   // الأسئلة الشائعة
   faqs: [
     {
-      q: "متى يصبح ملف التحميل المباشر (APK) متاحاً؟",
-      a: "الإصدار التأسيسي (1.0.0) قيد المراجعة النهائية قبل الإطلاق. فور نشر النسخة الرسمية من Floot سيتم تفعيل زر التحميل المباشر هنا مباشرةً."
+      q: "هل ملف التحميل المباشر (APK) متاح الآن؟",
+      a: "الإصدار التأسيسي (1.0.0) متاح للتحميل المباشر الآن بصيغة APK الرسمية الموقّعة (الإصدار 1.0.0) ويعمل مباشرة على أندرويد 8.0 فأحدث حتى بدون إنترنت."
     },
     {
       q: "هل التطبيق مجاني وخالٍ من الإعلانات؟",
